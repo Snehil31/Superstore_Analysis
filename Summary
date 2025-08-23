@@ -1,0 +1,39 @@
+🚀 Superstore Data Analysis (2014–2017) | SQL · Power BI
+
+This project presents a comprehensive business intelligence analysis of Superstore Sales Data spanning four years (2014–2017). Using SQL for data extraction and data cleaning, and Power BI for visualization, I uncovered key trends across categories, regions, and time periods. Here are the key findings:
+
+📌 Overall Insights
+•	💼 Technology led in total sales ($836K) and profit ($145K), followed by Furniture and Office Supplies.
+•	🏙️ New York City dominated both sales and quantity; California and New York were top-performing states.
+•	📦 Sub-categories like Phones, Chairs, and Storage were top revenue drivers, while Binders and Paper showed strong quantity growth.
+•	📈 Sales and profit peaked in November and December, indicating seasonal demand.
+•	🌍 West and East regions consistently outperformed others, with 2017 marking the highest growth year.
+
+📅 Year-wise Breakdown
+
+🔹 2014:
+•	Total sales: $484K | Profit: $50K
+•	Technology led category sales; Phones, Chairs, and Machines were top sub-categories.
+•	California topped state earnings; sales peaked in March, September, and November.
+
+🔹 2015:
+•	Total sales: $471K | Profit: $62K
+•	Furniture led category sales; Chairs, Phones, and Storage were top sub-categories.
+•	Profit margins improved despite a slight dip in sales.
+
+🔹 2016:
+•	Total sales: $609K | Profit: $82K
+•	Technology dominated again; Chairs and Phones led sub-category sales.
+•	West region led in both sales and profit; Q4 showed strong seasonal spikes.
+
+🔹 2017:
+•	Total sales: $733K | Profit: $93K
+•	Technology contributed 37% of total sales; Phones, Chairs, and Binders were top performers.
+•	Copiers showed notable profit spikes; East and West regions remained dominant.
+
+🧠 Skills Applied
+•	SQL for data extraction, data cleaning and EDA.
+•	Power BI for interactive dashboards and storytelling
+•	DAX for dynamic KPI calculations
+
+📎 This project helped me sharpen my analytical storytelling and dashboard design skills. Excited to apply these insights to real-world business cases.
